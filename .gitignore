@@ -1,0 +1,98 @@
+# ---------------------------
+# R session & history
+# ---------------------------
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+*.Rproj.user
+.Rproj.user/
+
+# ---------------------------
+# RStudio / Posit
+# ---------------------------
+.Rproj.user/
+*.Rproj.user
+rsconnect/
+.quarto/
+
+# ---------------------------
+# Package build artifacts
+# ---------------------------
+/*.tar.gz
+/*.Rcheck/
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+
+# ---------------------------
+# renv (keep renv.lock, ignore library)
+# ---------------------------
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# packrat (legacy)
+packrat/lib*/
+packrat/src/
+
+# ---------------------------
+# R Markdown / Quarto / knitr output
+# ---------------------------
+*_cache/
+/cache/
+*_files/
+*.utf8.md
+*.knit.md
+/_site/
+/_freeze/
+docs/
+
+# Rendered outputs (comment out if you want to commit them)
+*.html
+*.pdf
+*.docx
+
+# ---------------------------
+# Shiny
+# ---------------------------
+.shiny_app/
+
+# ---------------------------
+# Credentials & environment
+# ---------------------------
+.Renviron
+.httr-oauth
+.secrets/
+*.pem
+*.key
+
+# ---------------------------
+# Data & outputs (adjust to your project)
+# ---------------------------
+# data/raw/
+# output/
+*.rds.bak
+
+# ---------------------------
+# OS / editor files
+# ---------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+temp/
+tmp/
