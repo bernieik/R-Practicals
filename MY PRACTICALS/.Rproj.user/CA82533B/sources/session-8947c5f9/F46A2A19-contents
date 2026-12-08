@@ -13,18 +13,21 @@
 # =====================================================================
 
 # ---- 0. Packages ----------------------------------------------------
-pkgs <- c("readxl", "dplyr", "tidyr", "ggplot2", "brms", "loo")
-new  <- pkgs[!pkgs %in% rownames(installed.packages())]
-if (length(new)) install.packages(new)
-invisible(lapply(pkgs, library, character.only = TRUE))
+library(readxl)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(brms)
+library(loo)
 
-options(mc.cores = parallel::detectCores())
 set.seed(2026)
-
+getwd()
 # ---- 1. Data --------------------------------------------------------
 # Change the path to where the file sits on your machine
 file <- "PfK13 Mutations Aggregated.xlsx"
 raw  <- read_excel(file, sheet = 1)
+dim(raw)
+
 
 d <- raw %>%
   transmute(

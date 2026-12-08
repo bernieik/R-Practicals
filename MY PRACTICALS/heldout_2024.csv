@@ -1,0 +1,9 @@
+"county","mutation","y","n","pred_median","lo","hi","covered","pit"
+"Baringo","A675V",12,71,2,0,10,FALSE,0.972
+"Busia","C469Y",1,193,4,0,16,TRUE,0.18
+"Kericho","R561H",1,39,1,0,6,TRUE,0.502
+"Kisii","A675V",14,51,1,0,7,FALSE,0.991
+"Kisumu","A675V",2,58,2,0,7,TRUE,0.48
+"Kisumu","C469Y",1,305,8,1,33,TRUE,0.047
+"Kisumu","R561H",1,58,1,0,8.04999999999927,TRUE,0.532
+"Nakuru","A675V",1,4,0,0,1,TRUE,0.874
